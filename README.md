@@ -1,7 +1,7 @@
 ### dango0812 (Software Engineer)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dango0812&show_icons=true&hide_border=true&rank_icon=github)
-![GitHub Streak](https://streak-stats.demolab.com?user=dango0812&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
+![GitHub Streak](./profile/streak.svg)
 
 ### Open Source Contributions
 
